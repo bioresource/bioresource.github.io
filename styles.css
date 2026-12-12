@@ -1,0 +1,57 @@
+:root {
+  --ink: #172d25;
+  --muted: #476056;
+  --green: #215746;
+  --line: #d7e3da;
+  --pale: #e9f3eb;
+}
+
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: #f8faf8;
+  color: var(--ink);
+  font: 1rem/1.65 system-ui, sans-serif;
+}
+
+.wrap { width: min(66rem, calc(100% - 2rem)); margin-inline: auto; }
+header { background: #fff; border-bottom: 1px solid var(--line); }
+.header-inner, nav { display: flex; flex-wrap: wrap; align-items: center; }
+.header-inner { justify-content: space-between; gap: .5rem 1.5rem; padding-block: 1rem; }
+nav { gap: .25rem; }
+a { color: var(--green); }
+.brand, nav a, .button { font-weight: 650; text-decoration: none; }
+nav a { padding: .4rem .65rem; border-radius: .4rem; }
+nav a:hover, nav a[aria-current="page"] { background: var(--pale); }
+a:focus-visible { outline: 2px solid var(--green); outline-offset: 3px; }
+
+main { flex: 1; padding-block: clamp(2.5rem, 7vw, 5.5rem); }
+h1, h2, p { margin: 0; }
+h1, h2 { line-height: 1.2; }
+h1 { font-size: clamp(2.2rem, 6vw, 4rem); letter-spacing: -.04em; overflow-wrap: anywhere; }
+h2 { font-size: 1.35rem; }
+p { color: var(--muted); }
+.hero { padding: clamp(1.5rem, 6vw, 4.5rem); border-radius: 1rem; background: var(--pale); }
+.hero h1 { max-width: 19ch; }
+.hero h1 + p { margin-top: 1rem; max-width: 48ch; }
+.affiliation { margin-bottom: .75rem; font-weight: 650; }
+.button { display: inline-block; margin-top: 1.5rem; padding: .65rem 1rem; border-radius: .45rem; background: var(--green); color: #fff; }
+.button:hover { background: var(--ink); }
+.intro { margin-top: .75rem; }
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr)); gap: 1rem; }
+.grid, .intro + article { margin-top: 1.25rem; }
+article { padding: 1.35rem; background: #fff; border: 1px solid var(--line); border-radius: .65rem; }
+article p { margin-top: .5rem; }
+footer { padding-block: 1.25rem; border-top: 1px solid var(--line); color: var(--muted); font-size: .9rem; }
+.members {
+  margin-top: 2rem;
+}
+.year {
+  margin-top: 2rem;
+}
+#pi-heading {
+  margin-bottom: 1rem;
+}

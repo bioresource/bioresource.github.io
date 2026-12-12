@@ -1,104 +1,78 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Bioresource Process Control Engineering Personal Site</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Home | BPC Engineering</title>
+  <link rel="stylesheet" href="styles.css">
+
   <style>
-    :root{
-      --text:#111;
-      --muted:#666;
-      --rule:#d9d9d9;
-      --link:#6c63ff;
-      --bg:#fff;
-    }
-    *{box-sizing:border-box}
-    body{
-      margin:0;
-      background:var(--bg);
-      color:var(--text);
-      font:16px/1.65 system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Noto Sans", "Apple Color Emoji","Segoe UI Emoji";
-    }
-    .wrap{
-      max-width: 980px;
-      margin: 0 auto;
-      padding: 48px 20px 32px;
+    .pi-intro {
+      display: flex;
+      align-items: flex-start;
+      gap: 1rem;
+      max-width: 38rem;
+      margin-top: 1.5rem;
     }
 
-    /* Top nav */
-    .nav{
-      display:flex;
-      justify-content:center;
-      gap:10px;
-      margin-bottom: 18px;
-    }
-    .nav a{
-      text-decoration:none;
-      color:#4b4b4b;
-      font-size: 14px;
-      padding: 6px 10px;
-      border-radius: 6px;
-      background:#f3f3ff;
-    }
-    .nav a:hover{filter:brightness(0.97)}
-    .rule{
-      border:0;
-      border-top: 2px dotted var(--rule);
-      margin: 18px 0 34px;
+    .pi-photo {
+      display: block;
+      flex-shrink: 0;
+      width: clamp(96px, 18vw, 144px);
+      height: auto;
+      aspect-ratio: 1;
+      object-fit: cover;
+      border-radius: 0.5rem;
     }
 
-    h1{
-      margin: 0 0 18px;
-      font-size: 44px;
-      letter-spacing: -0.5px;
+    .pi-intro h2 {
+      margin-bottom: 0.35rem;
+      font-size: 1.1rem;
     }
-    p{margin:0 0 16px}
-    a{color:var(--link)}
-    a:hover{text-decoration:none}
 
-    .footer{
-      margin-top: 36px;
-      text-align:center;
-      color:var(--muted);
-      font-size: 14px;
+    .pi-name {
+      margin-top: 0.4rem;
+      font-size: 0.9rem;
+      font-weight: 650;
     }
-    .footer a{color:var(--link)}
   </style>
 </head>
-
-
 <body>
+  <header>
+    <div class="wrap header-inner">
+      <a class="brand" href="index.html">BPC Engineering</a>
+
+      <nav aria-label="Main navigation">
+        <a href="index.html" aria-current="page">Home</a>
+        <a href="projects.html">Projects</a>
+        <a href="publications.html">Publications</a>
+        <a href="people.html">People</a>
+      </nav>
+    </div>
+  </header>
+
   <main class="wrap">
-    <nav class="nav" aria-label="Primary">
-      <a href="my_people.html">People</a>
-    </nav>
+    <section class="hero">
+      <p class="affiliation">Universitas Gadjah Mada</p>
+      <h1>Bioresource Process Control Engineering Research Group</h1>
+      <a class="button" href="projects.html">Explore our projects</a>
+    </section>
 
-    <hr class="rule" />
-
-
-    <h1>Welcome to Bioresource Process Control Engineering Research Group</h1>
-    
-    <p>
-        The Bioresource Process Control Engineering Research Group was established in late 2022, following the completion of my PhD at the Department of Biosystems Machinery Engineering, Chungnam National University, Republic of Korea.
-    </p>
-    
-    <p>
-        Our research group is currently based in the Department of Agricultural and Biosystems Engineering, Universitas Gadjah Mada, Yogyakarta, Indonesia (<a href="https://tpb.tp.ugm.ac.id/en/homepage-2" target="_blank" rel="noopener">Go To</a>). Our research focuses on the application of process engineering, sensing technologies, mathematical modelling, automation, and intelligent control systems in the agricultural, food, and bioresource sectors.
-    </p>
-    
-    <p>
-        We are particularly interested in developing non-destructive sensing and data-driven approaches for monitoring, evaluating, and controlling biological and agricultural processes. Our research activities include near-infrared spectroscopy, hyperspectral imaging, machine learning, process optimisation, postharvest engineering, and the development of smart systems for agricultural and food applications.
-    </p>
-    
-    <p>
-        Through interdisciplinary research and collaboration, we aim to contribute to the development of efficient, sustainable, and intelligent technologies for the management and utilisation of biological resources.
-    </p>
-
-    <hr class="rule" />
-
-    <footer class="footer">
-      © Bioresource Process Control Engineering 2026 • email: hanim_za@ugm.ac.id • <a href="https://scholar.google.com/citations?user=6G2X51gAAAAJ&hl=id" target="_blank" rel="noopener">Google Scholar</a>
-    </footer>
+    <section class="pi-intro" aria-labelledby="pi-heading">
+      <img class="pi-photo" src="Figure/Frame-13.png" alt="" width="144" height="144">
+      <div>
+        <h2 id="pi-heading">A welcome from our PI</h2>
+        <p>Welcome to our research group. We use spectroscopy, imaging, and data modelling to assess the quality of agricultural and food products.</p>
+        <p class="pi-name">Hanim Zuhrotul Amanah, Ph.D</p>
+      </div>
+    </section>
   </main>
+
+  <footer>
+    <div class="wrap">
+      Bioresource Process Control Engineering Research Group · Universitas Gadjah Mada · <a href="https://scholar.google.com/citations?user=6G2X51gAAAAJ&hl=en&oi=ao" target="_blank" rel="noopener">Google Scholar</a> ·
+      <a href="https://orcid.org/0000-0003-2957-9039" target="_blank" rel="noopener">ORCiD</a> · <a href="https://github.com/bioresource" target="_blank" rel="noopener">GitHub</a> · <a href="mailto:hanim_za@ugm.ac.id">Email</a> 
+    </div>
+  </footer>
 </body>
 </html>
